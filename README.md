@@ -5,7 +5,7 @@ I build websites and e-commerce platforms, and open-source tools for the servers
 and hardware we run.
 
 ### What I work on
-- **Web platforms**: Django, WordPress, e-commerce
+- **Web platforms**: Laravel, Django, WordPress, e-commerce
 - **Desktop and system tools**: Rust, Python
 - **Infrastructure**: Linux, Docker, Proxmox, Raspberry Pi
 
@@ -20,6 +20,7 @@ and hardware we run.
 ### Tech
 <p>
 <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+<img alt="Laravel" src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white">
 <img alt="Django" src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white">
 <img alt="Rust" src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white">
 <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
