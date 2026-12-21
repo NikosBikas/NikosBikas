@@ -7,7 +7,7 @@ and hardware we run.
 ### What I work on
 - **Web platforms**: Laravel, Django, WordPress and WooCommerce
 - **Desktop and system tools**: Rust, Python
-- **Infrastructure and networking**: Linux, Docker, Proxmox, Raspberry Pi; MikroTik, Ubiquiti and Ruckus networks
+- **Infrastructure and networking**: Linux, Docker, Proxmox, Raspberry Pi; MikroTik, Ubiquiti UniFi and Ruckus networks, WireGuard VPNs
 
 ### Featured projects
 | Project | What it does |
@@ -24,7 +24,7 @@ and hardware we run.
 | **Frontend** | <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"> |
 | **CMS and e-commerce** | <img alt="WordPress" src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white"> <img alt="WooCommerce" src="https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white"> |
 | **Infrastructure** | <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"> <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"> <img alt="Proxmox" src="https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white"> |
-| **Networking** | <img alt="MikroTik" src="https://img.shields.io/badge/MikroTik-293239?style=flat-square&logo=mikrotik&logoColor=white"> <img alt="Ubiquiti" src="https://img.shields.io/badge/Ubiquiti-0559C9?style=flat-square&logo=ubiquiti&logoColor=white"> <img alt="Ruckus" src="https://img.shields.io/badge/Ruckus-F26722?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI%2BPHBhdGggZD0iTTIgOC41YTE1IDE1IDAgMCAxIDIwIDAiLz48cGF0aCBkPSJNNS41IDEyLjVhMTAgMTAgMCAwIDEgMTMgMCIvPjxwYXRoIGQ9Ik05IDE2LjVhNSA1IDAgMCAxIDYgMCIvPjxjaXJjbGUgY3g9IjEyIiBjeT0iMjAiIHI9IjEuMyIgZmlsbD0id2hpdGUiIHN0cm9rZT0ibm9uZSIvPjwvc3ZnPg%3D%3D&logoColor=white"> |
+| **Networking** | <img alt="MikroTik" src="https://img.shields.io/badge/MikroTik-293239?style=flat-square&logo=mikrotik&logoColor=white"> <img alt="Ubiquiti UniFi" src="https://img.shields.io/badge/Ubiquiti%20UniFi-0559C9?style=flat-square&logo=ubiquiti&logoColor=white"> <img alt="Ruckus" src="https://img.shields.io/badge/Ruckus-F26722?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI%2BPHBhdGggZD0iTTIgOC41YTE1IDE1IDAgMCAxIDIwIDAiLz48cGF0aCBkPSJNNS41IDEyLjVhMTAgMTAgMCAwIDEgMTMgMCIvPjxwYXRoIGQ9Ik05IDE2LjVhNSA1IDAgMCAxIDYgMCIvPjxjaXJjbGUgY3g9IjEyIiBjeT0iMjAiIHI9IjEuMyIgZmlsbD0id2hpdGUiIHN0cm9rZT0ibm9uZSIvPjwvc3ZnPg%3D%3D&logoColor=white"> <img alt="WireGuard" src="https://img.shields.io/badge/WireGuard-88171A?style=flat-square&logo=wireguard&logoColor=white"> |
 
 ### Activity
 <picture>
