@@ -1,4 +1,4 @@
-# Hi, I'm Nikolaos 👋
+# Hi, I'm Nikolaos <img src="wave.svg" width="36" height="36" alt="👋">
 
 Founder of **[The Creators Digital Agency](https://thecreators.gr)** in Athens, Greece.
 I build websites and e-commerce platforms, and open-source tools for the servers
