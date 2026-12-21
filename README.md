@@ -7,7 +7,7 @@ and hardware we run.
 ### What I work on
 - **Web platforms**: Laravel, Django, WordPress, e-commerce
 - **Desktop and system tools**: Rust, Python
-- **Infrastructure**: Linux, Docker, Proxmox, Raspberry Pi
+- **Infrastructure and networking**: Linux, Docker, Proxmox, MikroTik, Raspberry Pi
 
 ### Featured projects
 | Project | What it does |
@@ -29,6 +29,7 @@ and hardware we run.
 <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
 <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
 <img alt="Proxmox" src="https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white">
+<img alt="MikroTik" src="https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logo=mikrotik&logoColor=white">
 </p>
 
 ### Activity
