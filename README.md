@@ -1,40 +1,24 @@
-## Hi there<img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Hi.gif" width="29px"> 
+# Hi, I'm Nikolaos 👋
 
-```python
-#!/usr/bin/python
-# -*- coding: utf-8 -*-
+Founder of **[The Creators Digital Agency](https://thecreators.gr)** in Athens, Greece.
+I build websites and e-commerce platforms, and open-source tools for the servers
+and hardware we run.
 
+### What I work on
+- **Web platforms**: Django, WordPress, e-commerce
+- **Desktop and system tools**: Rust, Python
+- **Infrastructure**: Linux, Docker, Proxmox, Raspberry Pi
 
-class FullStackDeveloper:
+### Featured projects
+| Project | What it does |
+|---|---|
+| [GreenSpeedster](https://github.com/NikosBikas/GreenSpeedster) | Open-source e-commerce platform for online merchants |
+| [pi4-eon-stableboot](https://github.com/NikosBikas/pi4-eon-stableboot) | Fixes reboot hangs on Raspberry Pi 4 + Argon EON running Proxmox |
+| [PwdVault](https://github.com/NikosBikas/PwdVault) | Password vault in Python |
+| [wp-pot-po-mo-generator](https://github.com/NikosBikas/wp-pot-po-mo-generator) | Generates WordPress translation files |
 
-    def __init__(self):
-        self.first_name = "Nikos"
-        self.last_name = "Bikas"
-        self.role = "FullStack Developer"
+### Tech
+Python · Django · Rust · JavaScript · TypeScript · WordPress · Linux · Docker
 
-    def say_hi(self):
-        print("Thanks for dropping by, hope you find some of my work interesting.")
-
-
-me = FullStackDeveloper()
-me.say_hi()
-```
-
-<!-- #### 📊  GitHub Stats -->
-
-<!-- [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=thrillseeker01&theme=radical&layout=compact)](https://github.com/anuraghazra/github-readme-stats) -->
-
-<!-- I'm a passionate self-taught Full Stack Web Developer 🚀 from Greece. -->
-
-<!-- ## Pharmacy Student :mortar_board:
-
-<img align="right" alt="GIF" width="500" src="https://github.githubassets.com/images/modules/profile/profile-joined-github-dark.svg" />
-
-currently, I'm studying programming and computer science and learning some tools that allow me to analyze complex systems.
-
-
-
-
-
-
-
+### Contact
+🌐 [thecreators.gr](https://thecreators.gr)
