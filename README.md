@@ -12,6 +12,7 @@ and hardware we run.
 ### Featured projects
 | Project | What it does |
 |---|---|
+| [BMC Studio](https://github.com/NikosBikas/bmc-studio) | Desktop app for Supermicro servers over IPMI: power, sensors, remote console, firmware updates. Windows, macOS and Linux |
 | [GreenSpeedster](https://github.com/NikosBikas/GreenSpeedster) | Open-source e-commerce platform for online merchants |
 | [pi4-eon-stableboot](https://github.com/NikosBikas/pi4-eon-stableboot) | Fixes reboot hangs on Raspberry Pi 4 + Argon EON running Proxmox |
 | [PwdVault](https://github.com/NikosBikas/PwdVault) | Password vault in Python |
