@@ -17,6 +17,7 @@ and hardware we run.
 | [pi4-eon-stableboot](https://github.com/NikosBikas/pi4-eon-stableboot) | Fixes reboot hangs on Raspberry Pi 4 + Argon EON running Proxmox |
 | [PwdVault](https://github.com/NikosBikas/PwdVault) | Password vault in Python |
 | [wp-pot-po-mo-generator](https://github.com/NikosBikas/wp-pot-po-mo-generator) | Generates WordPress translation files |
+| [Acer C720 Keyboard Fix](https://github.com/NikosBikas/Acer_C720_Keyboard_Fix_Linux) | Fixes the Acer C720 Chromebook keyboard on Linux (Debian/Ubuntu and Arch) |
 
 ### Tech
 | Area | Stack |
